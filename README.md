@@ -1,5 +1,7 @@
 # UI component checklist
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25165774.svg)](https://doi.org/10.5281/zenodo.25165774)
+
 The checks a button, form field, menu, dialog or any other interface part should pass before it ships: keyboard
 access, visible focus, high-contrast mode, contrast, small screens, long text, layout shift, motion, and the states each
 kind of element needs. 35 rules, each with why it matters, how it is checked and the standard it comes from.

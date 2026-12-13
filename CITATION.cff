@@ -7,6 +7,7 @@ version: "2027-01"
 license: CC-BY-4.0
 url: "https://www.webtopic.com/how-we-make-and-test/"
 repository-code: "https://github.com/sudiptagupta/ui-component-checklist"
+doi: "10.5281/zenodo.25165774"
 authors:
   - given-names: "Sudipta"
     family-names: "Gupta"
