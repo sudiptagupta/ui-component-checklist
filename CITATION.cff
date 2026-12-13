@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this checklist, please cite it as below."
+title: "UI component checklist"
+abstract: "The checks an interface part should pass before it ships: keyboard access, visible focus, contrast, small screens, long text, layout shift, motion and the states each kind of element needs, with the standard each rule comes from."
+type: dataset
+version: "2027-01"
+license: CC-BY-4.0
+url: "https://www.webtopic.com/how-we-make-and-test/"
+repository-code: "https://github.com/sudiptagupta/ui-component-checklist"
+authors:
+  - given-names: "Sudipta"
+    family-names: "Gupta"
+    website: "https://www.webtopic.com/about/"
+keywords:
+  - "accessibility"
+  - "WCAG"
+  - "UI components"
+  - "design systems"
+  - "checklist"
+  - "React Native"
